@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://kavyakala-poetry.netlify.app/</loc>
+    </url>
+
+    <url>
+        <loc>https://kavyakala-poetry.netlify.app/poems</loc>
+    </url>
+
+    <url>
+        <loc>https://kavyakala-poetry.netlify.app/collections</loc>
+    </url>
+
+    <url>
+        <loc>https://kavyakala-poetry.netlify.app/about</loc>
+    </url>
+
+    <url>
+        <loc>https://kavyakala-poetry.netlify.app/gallery</loc>
+    </url>
+
+    <url>
+        <loc>https://kavyakala-poetry.netlify.app/contact</loc>
+    </url>
+
+</urlset>
